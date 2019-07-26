@@ -1,2 +1,3 @@
 - [La documentation _officielle_.](https://fr.reactjs.org/docs/getting-started.html#learn-react)
 - [Formik : un outil pour créer des formulaires.](https://jaredpalmer.com/formik/)
+- [Principe de responsabilité unique](https://fr.wikipedia.org/wiki/Principe_de_responsabilit%C3%A9_unique)
